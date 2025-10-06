@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Finance Data API
 
 FastAPI service for financial data analytics.  
@@ -19,3 +20,6 @@ docker compose up --build
 - `POST /transactions`
 - `GET /transactions`
 - `GET /reports/summary`
+=======
+# finance-data-api
+>>>>>>> df5418f69f96e1afc6c3ddb97062eef62d035389
